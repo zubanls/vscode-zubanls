@@ -1,6 +1,10 @@
 # Change Log
 
-## 0.2.4
+## 0.2.6
+
+Upgrade the default Zuban version
+
+## 0.2.5
 
 Improve Windows support for environments
 
