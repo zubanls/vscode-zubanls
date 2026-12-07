@@ -1,6 +1,6 @@
 # Change Log
 
-## 0.2.6 / 0.2.7
+## 0.2.6+
 
 Upgrade the default Zuban version
 
